@@ -1,0 +1,47 @@
+{
+  "name": "CafeVenue — Booking Venue Cafe untuk Bazar & Event",
+  "short_name": "CafeVenue",
+  "description": "Platform multi-cafe yang menghubungkan penyelenggara bazar/event dengan pemilik cafe. Cek kalender area, ajukan booking, dan verifikasi DP.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#08070F",
+  "theme_color": "#08070F",
+  "lang": "id",
+  "categories": ["business", "events", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Cari Venue",
+      "short_name": "Cari Venue",
+      "url": "/venues",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Login Penyelenggara",
+      "short_name": "Penyelenggara",
+      "url": "/login",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Portal Pengelola Cafe",
+      "short_name": "Mitra Cafe",
+      "url": "/cafe/login",
+      "icons": [{ "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml" }]
+    }
+  ]
+}

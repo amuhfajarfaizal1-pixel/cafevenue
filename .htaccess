@@ -1,0 +1,9 @@
+# CafeVenue - InfinityFree shared hosting entry point
+Options -Indexes
+RewriteEngine On
+
+# InfinityFree does not support symlinks; map public disk URLs directly to storage.
+RewriteRule ^storage/(.*)$ /storage/app/public/$1 [END]
+
+# Expose only Laravel's public directory; keep app/, vendor/, .env and storage private.
+RewriteRule (.*) /public/$1 [L]
